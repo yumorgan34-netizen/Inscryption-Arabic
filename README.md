@@ -8,7 +8,7 @@
 ![المنصة](https://img.shields.io/badge/platform-Windows-0b6fc2?style=flat-square)
 ![السعر](https://img.shields.io/badge/price-free-2ea44f?style=flat-square)
 
-[**⬇️ تحميل التعريب v1.1**](https://github.com/yumorgan34-netizen/Inscryption-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Inscryption-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Inscryption-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
+[**⬇️ تحميل التعريب v1.2**](https://github.com/yumorgan34-netizen/Inscryption-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Inscryption-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Inscryption-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
 
 </div>
 
@@ -23,7 +23,7 @@
 | **اللعبة** | Inscryption — إنكريبتشن |
 | **المعرّف على Steam** | [1092790](https://store.steampowered.com/app/1092790) |
 | **المنصة** | Steam · Windows |
-| **الإصدار** | v1.1 — 2026-12-22 |
+| **الإصدار** | v1.2 — 2026-12-24 |
 | **حجم الحزمة** | 39.3 م.ب |
 | **صيغة التوزيع** | حزمة ZIP — ملفات ترجمة فقط |
 
@@ -76,6 +76,12 @@
 - صفحة التعريب لا تقدّم دعمًا لأي نسخة مقرصنة.
 
 ## سجل التغييرات
+
+### v1.2 — 2026-12-24
+
+- إصلاح خط ولغة القوائم العربية.
+- ضبط أحجام النصوص واتجاهها.
+- إصلاح عرض الحوارات المتقطعة حرفًا بحرف.
 
 ### v1.1 — 2026-12-22
 
